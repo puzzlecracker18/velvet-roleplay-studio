@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root {
+  --accent-rgb: 214, 184, 138;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #090a0e;
+  color: #f3f4f6;
+  overflow: hidden;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+}
+
+.accent-text {
+  color: rgb(var(--accent-rgb));
+}
+
+.accent-bg-soft {
+  background-color: rgba(var(--accent-rgb), 0.14);
+}
+
+.accent-border {
+  border-color: rgba(var(--accent-rgb), 0.35);
+}
+
+.accent-ring {
+  box-shadow: 0 0 0 1px rgba(var(--accent-rgb), 0.32), 0 8px 32px -12px rgba(var(--accent-rgb), 0.3);
+}
+
+/* Custom thin scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
